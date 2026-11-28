@@ -27,14 +27,17 @@ def pick(src, lo, hi, n):
 # project: list of (film file, film index on the page, start, end, frame count, crop)
 PLAN = {
     'nongfu': [('film.mp4', 0, 0.2, 25.6, 16, '')],
-    'shell': [('film1.mp4', 0, 0.5, 27.5, 6, ''), ('film2.mp4', 1, 0.5, 42.5, 6, '')],
+    'shell': [('film1.mp4', 0, 0.5, 27.5, 5, ''), ('mech.mp4', 1, 0.5, 42.0, 5, ''), ('riders.mp4', 2, 1.5, 28.0, 5, '')],
     'pub': [('frogprince.mp4', 'frog', 25, 585, 16, 'crop=1280:532:0:94'), ('tuas.mp4', 'tuas', 3, 232, 12, ''),
             ('flashmob.mp4', 'flash', 2.0, 48.0, 16, 'crop=1600:670:0:115')],
     'nlb': [('film.mp4', 0, 3.0, 36.0, 16, '')],
     'canon': [('film.mp4', 0, 1.0, 24.0, 16, '')],
 }
-out = {}
+import sys
+ONLY = sys.argv[1:]
+out = json.load(open(os.path.join(ROOT, 'src', 'sheets.json'))) if ONLY else {}
 for pid, srcs in PLAN.items():
+    if ONLY and pid not in ONLY: continue
     d = os.path.join(A, pid, 'cs'); os.makedirs(d, exist_ok=True)
     for f in os.listdir(d): os.remove(os.path.join(d, f))
     frames, k, prev = [], 0, None

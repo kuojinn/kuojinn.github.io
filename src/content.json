@@ -50,8 +50,13 @@
         },
         {
           "type": "file",
-          "src": "film2",
-          "poster": "pf2"
+          "src": "mech",
+          "poster": "pmech"
+        },
+        {
+          "type": "file",
+          "src": "riders",
+          "poster": "priders"
         },
         {
           "type": "post",
@@ -269,6 +274,17 @@
         "loop"
       ],
       "featured": true
+    },
+    {
+      "id": "elsupremo",
+      "client": "El Supremo Rum",
+      "title": "El Supremo 18",
+      "featured": true,
+      "sub": "Packaging, label design and social.",
+      "line": "A rum from the jungles of Paraguay, dressed for its eighteenth year.",
+      "body": "Label and packaging design for the 18 year old expression, and the brand's social channels.",
+      "films": [],
+      "credits": []
     },
     {
       "id": "pru",

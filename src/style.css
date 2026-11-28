@@ -112,9 +112,10 @@ body.home-light .intro { color: rgba(22,21,19,.62); }
 .films.many { grid-template-columns: 1fr 1fr; }
 .films.many > :first-child { grid-column: 1 / -1; }
 .films.tall { grid-template-columns: repeat(3, 1fr); }
+.films.tall:has(> :nth-child(4)) { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 699px) {
   .films.many { grid-template-columns: 1fr; }
-  .films.tall { grid-template-columns: repeat(3, 78%); overflow-x: auto; scroll-snap-type: x mandatory; margin-right: calc(-1 * (var(--gr) + var(--pad))); padding-right: calc(var(--gr) + var(--pad)); }
+  .films.tall, .films.tall:has(> :nth-child(4)) { grid-template-columns: repeat(4, 78%); overflow-x: auto; scroll-snap-type: x mandatory; margin-right: calc(-1 * (var(--gr) + var(--pad))); padding-right: calc(var(--gr) + var(--pad)); }
   .films.tall > * { scroll-snap-align: start; }
 }
 .film-wrap { margin: 0; display: grid; gap: 10px; }
