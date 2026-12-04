@@ -110,7 +110,7 @@ def reel(imgs):
             return
         n = len(buf)
         cls = {1: 'row lone', 2: 'row n2', 3: 'row n3', 4: 'row n4'}[n]
-        rows.append(f'<div class="{cls}">' + ''.join(f'<figure>{img(s, w, h)}</figure>' for s, w, h in buf) + '</div>')
+        rows.append(f'<div class="{cls}">' + ''.join(f'<figure style="flex-grow:{w / h:.4f}">{img(s, w, h)}</figure>' for s, w, h in buf) + '</div>')
         buf.clear()
     for s, w, h in imgs:
         if w / h >= 1.25:
@@ -164,13 +164,21 @@ for i, p in enumerate(P):
     lp = loops(p)
     tri = p.get('heroLayout') == 'tri'
     hero = ''.join(video(m, j, w, h, cls='on' if k == 0 else '') for k, (m, j, w, h) in enumerate(lp))
+    frames_style = ''
+    if not hero and p.get('heroImg'):
+        # a still chosen as the hero, shown whole at its own shape
+        s, w, h = ref(pid, p['heroImg'])
+        hero = f'<img class="on" src="{s}" alt="" width="{w}" height="{h}">'
+        frames_style = f' style="aspect-ratio:{w}/{h}"'
     if not hero:
         s, w, h = numbered(pid)[0]
         hero = f'<img class="on" src="{s}" alt="" width="{w}" height="{h}">'
 
     used = {ref(pid, f['poster'])[0] for f in p['films']}
+    if p.get('heroImg'):
+        used.add(ref(pid, p['heroImg'])[0])
     rest = [x for x in numbered(pid) if x[0] not in used]
-    if not lp:
+    if not lp and not p.get('heroImg'):
         rest = rest[1:]
 
     parts = ''
@@ -196,7 +204,7 @@ for i, p in enumerate(P):
     projects.append(f'''
 <article class="view project{' light' if p.get('theme') == 'light' else ''}" id="v-{pid}" hidden data-title="{e(p['title'] + ', ' + p['client'] + ' | ' + me['name'])}">
   <header class="p-hero">
-    <div class="p-frames{' tri' if tri else ''}">{hero}</div>
+    <div class="p-frames{' tri' if tri else ''}{' whole' if frames_style else ''}"{frames_style}>{hero}</div>
     <div class="p-title"><div class="inner">
       <h2>{words(p['title'])}</h2>
       <p class="sub">{e(p['sub'])}</p>

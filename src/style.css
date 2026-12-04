@@ -145,14 +145,14 @@ body.home-light .intro { color: rgba(22,21,19,.62); }
 
 /* Images, always shown whole */
 .reel { display: grid; gap: 12px; }
-.reel .row { display: grid; gap: 12px; align-items: start; }
-.reel .row.n2 { grid-template-columns: 1fr 1fr; }
-.reel .row.n3 { grid-template-columns: repeat(3, 1fr); }
-.reel .row.n4 { grid-template-columns: repeat(4, 1fr); }
+/* Images in a row share one height, each at its own width */
+.reel .row { display: flex; gap: 12px; align-items: flex-start; }
+.reel .row > figure { flex-basis: 0; min-width: 0; }
+.reel .row:not(.n2):not(.n3):not(.n4) > figure { flex: 1 1 0; }
 .reel .row.lone figure { width: min(100%, 620px); margin-inline: auto; }
 .reel figure { margin: 0; background: var(--bg-2); }
 .reel img { width: 100%; height: auto; }
-@media (max-width: 699px) { .reel .row.n3, .reel .row.n4 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 699px) { .reel .row.n3, .reel .row.n4 { flex-wrap: wrap; } .reel .row.n3 > figure, .reel .row.n4 > figure { flex: 1 1 calc(50% - 6px) !important; } }
 
 /* Chapters (PUB) */
 .chapter { display: grid; gap: 12px; padding-top: var(--space); }
@@ -187,6 +187,14 @@ body.home-light .intro { color: rgba(22,21,19,.62); }
 .project.light .p-frames { position: relative; inset: auto; aspect-ratio: 16 / 9; overflow: hidden; margin-inline: calc(var(--gl) + var(--pad)) calc(var(--gr) + var(--pad)); }
 @media (max-width: 699px) { .project.light .p-frames { aspect-ratio: 1 / 1; } }
 .project.light .next { background: #0b0b0a; color: #eeebe5; }
+.project.light .p-frames.whole { background: #faf9f6; }
+.project.light .p-frames.whole > img { object-fit: contain; }
+.project.light .lead { padding-block: clamp(64px, 9vw, 128px) clamp(40px, 6vw, 88px); }
+.project.light .reel { gap: clamp(12px, 1.6vw, 24px); }
+.project.light .reel .row { gap: clamp(12px, 1.6vw, 24px); }
+.project.light .reel figure { background: transparent; }
+/* White-ground artwork melts into the page instead of sitting in a white box */
+.project.light .p-frames.whole > img, .project.light .reel img { mix-blend-mode: multiply; }
 
 /* ---------- Info ---------- */
 .info { position: relative; z-index: 2; background: var(--bg); padding-top: calc(env(safe-area-inset-top, 0px) + 40px); padding-bottom: 48px; }
