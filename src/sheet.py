@@ -26,7 +26,7 @@ def pick(src, lo, hi, n):
 
 # project: list of (film file, film index on the page, start, end, frame count, crop)
 PLAN = {
-    'nongfu': [('film.mp4', 0, 0.2, 25.6, 16, '')],
+    'nongfu': [('film.mp4', 0, 0.2, 25.6, 12, ''), ('film2.mp4', 1, 1.5, 26.0, 10, '')],
     'shell': [('film1.mp4', 0, 0.5, 27.5, 5, ''), ('mech.mp4', 1, 0.5, 42.0, 5, ''), ('riders.mp4', 2, 1.5, 28.0, 5, '')],
     'pub': [('frogprince.mp4', 'frog', 25, 585, 16, 'crop=1280:532:0:94'), ('tuas.mp4', 'tuas', 3, 232, 12, ''),
             ('flashmob.mp4', 'flash', 2.0, 48.0, 16, 'crop=1600:670:0:115')],

@@ -15,12 +15,17 @@
       "title": "Unbottle Wonder",
       "sub": "Nongfu Spring Cha π. Creative lead at Briq, 2026.",
       "line": "Every possibility starts with the twist of a cap.",
-      "body": "Cha π, a ready-to-drink tea from China, was launching across Southeast Asia, and the brand's down-to-earth voice had to survive every market. So the wonder begins in an ordinary moment. Twist the cap, and characters from the Cha π world step out beside real people on real streets.",
+      "body": "Cha π, a ready-to-drink tea from China, was launching across Southeast Asia, and the brand's down-to-earth voice had to survive every market. So the wonder begins in an ordinary moment. Twist the cap, and characters from the Cha π world step out beside real people on real streets and rooftops.",
       "films": [
         {
           "type": "file",
           "src": "film",
           "poster": "h3"
+        },
+        {
+          "type": "file",
+          "src": "film2",
+          "poster": "pf2"
         }
       ],
       "credits": [
@@ -282,7 +287,7 @@
       "featured": true,
       "sub": "Packaging, label design and social.",
       "line": "A rum from the jungles of Paraguay, dressed for its eighteenth year.",
-      "body": "Label and packaging design for the 18 year old expression, and the brand's social channels.",
+      "body": "Label illustration and packaging design for the aged expressions, and the brand's social channels.",
       "films": [],
       "credits": []
     },
