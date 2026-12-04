@@ -285,11 +285,11 @@
       "client": "El Supremo Rum",
       "title": "El Supremo 18",
       "featured": true,
-      "sub": "Packaging, label design and social.",
+      "sub": "El Supremo Rum. Packaging, label design and social. Creative lead at Briq.",
       "line": "A rum from the jungles of Paraguay, dressed for its eighteenth year.",
       "body": "Label illustration and packaging design for the aged expressions, and the brand's social channels.",
       "films": [],
-      "credits": [],
+      "credits":[["Creative lead","Kuo Jinn"]],
       "theme": "light",
       "heroImg": "00a"
     },
