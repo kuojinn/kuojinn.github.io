@@ -234,7 +234,7 @@ info = f'''
   <div class="wrap"><div class="inner">
     <p class="lead">{e(c['about'][0])}</p>
     <div class="info-grid">
-      <div class="about">{about}<p class="small">{e(c['education'])}</p></div>
+      <div class="about">{about}<p class="small">{e(c['awards'])}</p><p class="small">{e(c['skills'])}</p><p class="small">{e(c['education'])}</p></div>
       <ul class="jobs">{jobs}</ul>
     </div>
     <section class="contact" id="contact">
