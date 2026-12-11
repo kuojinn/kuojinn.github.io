@@ -417,7 +417,7 @@
   ],
   "about": [
     "Ten years in Singapore agencies, between strategy, art direction and craft. I'd rather be in the room when the work is made than sign it off from a distance.",
-    "At Briq I grew the creative department from four people to nine, mentored five creatives (three since promoted), and lead creative direction across eight to ten accounts, with pitch wins for Shell and Nongfu Spring Cha π. Before that, Distilleri, Tribal Worldwide and Dentsu, where I went from junior to art director in 13 months."
+    "At Briq I grew the creative department from four people to nine, mentored five creatives (three since promoted), and lead creative direction across eight to ten accounts, with pitch wins for Shell and Nongfu Spring Cha π. Before that, Distilleri, Tribal Worldwide and Dentsu, where I went from junior to art director in a year."
   ],
   "experience": [
     [
@@ -435,13 +435,23 @@
     [
       "2016 to 2019",
       "Art director, Dentsu"
-    ],
-    [
-      "2015",
-      "Intern, J. Walter Thompson"
     ]
   ],
-  "education": "BA (Hons) Communication Design, Glasgow School of Art, 2015. Diploma in Visual Communication, Nanyang Polytechnic, 2011.",
-  "awards": "The PUB short film won Gold at the Gong Awards and the Markees, Bronze at the Gong Awards and AdStars, and Best Cinematography at the Canberra International Film Festival.",
-  "skills": "Creative and art direction, brand strategy, brand film and CGI production, social content, visual identity. AI workflows with Claude, ChatGPT, Higgsfield and Figma."
+  "education": [
+    "BA (Hons) Communication Design, Glasgow School of Art, 2015",
+    "Diploma in Visual Communication, Nanyang Polytechnic, 2011"
+  ],
+  "awards": [
+    "Gold, Gong Awards and Markees",
+    "Bronze, Gong Awards and AdStars",
+    "Best Cinematography, Canberra International Film Festival"
+  ],
+  "skills": [
+    "Creative and art direction",
+    "Brand strategy",
+    "Brand film and CGI production",
+    "Social content",
+    "Visual identity",
+    "AI workflows with Claude, ChatGPT, Higgsfield and Figma"
+  ]
 }

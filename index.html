@@ -216,6 +216,11 @@ body.home-light .intro { color: rgba(22,21,19,.62); }
 @media (min-width: 900px) { .info-grid { grid-template-columns: 1fr 1fr; gap: 12px; } }
 .about { display: grid; gap: 16px; max-width: 42ch; font-size: 18px; line-height: 1.6; color: var(--mute); }
 .about .small { padding-top: 8px; }
+.about .pts { padding-top: 8px; font-size: 14px; line-height: 1.5; }
+.about .pts h3 { font: inherit; color: var(--fg); margin: 0 0 8px; }
+.about .pts ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.about .pts li { padding-left: 14px; position: relative; }
+.about .pts li::before { content: ""; position: absolute; left: 0; top: .7em; width: 5px; height: 1px; background: currentColor; }
 .jobs { list-style: none; margin: 0; padding: 0; }
 .jobs li { display: grid; grid-template-columns: 9em minmax(0, 1fr); gap: 16px; padding-block: 12px; border-top: 1px solid var(--line); font-size: 16px; }
 .jobs li:last-child { border-bottom: 1px solid var(--line); }
@@ -492,8 +497,8 @@ body.home-light .intro { color: rgba(22,21,19,.62); }
   <div class="wrap"><div class="inner">
     <p class="lead">Ten years in Singapore agencies, between strategy, art direction and craft. I&#x27;d rather be in the room when the work is made than sign it off from a distance.</p>
     <div class="info-grid">
-      <div class="about"><p>At Briq I grew the creative department from four people to nine, mentored five creatives (three since promoted), and lead creative direction across eight to ten accounts, with pitch wins for Shell and Nongfu Spring Cha π. Before that, Distilleri, Tribal Worldwide and Dentsu, where I went from junior to art director in 13 months.</p><p class="small">The PUB short film won Gold at the Gong Awards and the Markees, Bronze at the Gong Awards and AdStars, and Best Cinematography at the Canberra International Film Festival.</p><p class="small">Creative and art direction, brand strategy, brand film and CGI production, social content, visual identity. AI workflows with Claude, ChatGPT, Higgsfield and Figma.</p><p class="small">BA (Hons) Communication Design, Glasgow School of Art, 2015. Diploma in Visual Communication, Nanyang Polytechnic, 2011.</p></div>
-      <ul class="jobs"><li><span class="when">Since 2024</span><span>Creative lead, Briq</span></li><li><span class="when">2022 to 2023</span><span>Art director, Distilleri</span></li><li><span class="when">2020 to 2022</span><span>Art director, Tribal Worldwide</span></li><li><span class="when">2016 to 2019</span><span>Art director, Dentsu</span></li><li><span class="when">2015</span><span>Intern, J. Walter Thompson</span></li></ul>
+      <div class="about"><p>At Briq I grew the creative department from four people to nine, mentored five creatives (three since promoted), and lead creative direction across eight to ten accounts, with pitch wins for Shell and Nongfu Spring Cha π. Before that, Distilleri, Tribal Worldwide and Dentsu, where I went from junior to art director in a year.</p><div class="pts"><h3>PUB short film awards</h3><ul><li>Gold, Gong Awards and Markees</li><li>Bronze, Gong Awards and AdStars</li><li>Best Cinematography, Canberra International Film Festival</li></ul></div><div class="pts"><h3>Skills</h3><ul><li>Creative and art direction</li><li>Brand strategy</li><li>Brand film and CGI production</li><li>Social content</li><li>Visual identity</li><li>AI workflows with Claude, ChatGPT, Higgsfield and Figma</li></ul></div><div class="pts"><h3>Education</h3><ul><li>BA (Hons) Communication Design, Glasgow School of Art, 2015</li><li>Diploma in Visual Communication, Nanyang Polytechnic, 2011</li></ul></div></div>
+      <ul class="jobs"><li><span class="when">Since 2024</span><span>Creative lead, Briq</span></li><li><span class="when">2022 to 2023</span><span>Art director, Distilleri</span></li><li><span class="when">2020 to 2022</span><span>Art director, Tribal Worldwide</span></li><li><span class="when">2016 to 2019</span><span>Art director, Dentsu</span></li></ul>
     </div>
     <section class="contact" id="contact">
       <a class="big" href="mailto:kuojinn@gmail.com">kuojinn@gmail.com</a>

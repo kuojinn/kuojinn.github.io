@@ -229,12 +229,14 @@ for i, p in enumerate(P):
 # ---------- info ----------
 jobs = ''.join(f'<li><span class="when">{e(a)}</span><span>{e(b)}</span></li>' for a, b in c['experience'])
 about = ''.join(f'<p>{e(x)}</p>' for x in c['about'][1:])
+def pts(label, xs):
+    return f'<div class="pts"><h3>{e(label)}</h3><ul>' + ''.join(f'<li>{e(x)}</li>' for x in xs) + '</ul></div>'
 info = f'''
 <main class="view info" id="v-info" hidden data-title="Info | {e(me['name'])}">
   <div class="wrap"><div class="inner">
     <p class="lead">{e(c['about'][0])}</p>
     <div class="info-grid">
-      <div class="about">{about}<p class="small">{e(c['awards'])}</p><p class="small">{e(c['skills'])}</p><p class="small">{e(c['education'])}</p></div>
+      <div class="about">{about}{pts('PUB short film awards', c['awards'])}{pts('Skills', c['skills'])}{pts('Education', c['education'])}</div>
       <ul class="jobs">{jobs}</ul>
     </div>
     <section class="contact" id="contact">
