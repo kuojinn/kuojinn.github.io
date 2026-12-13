@@ -364,7 +364,7 @@
       "title": "W Residences Marina View",
       "sub": "IOI Properties. Creative lead at Briq, 2025.",
       "line": "Make the inside move.",
-      "body": "Launch film and campaign for W Residences at Marina View.",
+      "body": "Launch film, campaign and website for W Residences at Marina View.",
       "films": [
         {
           "type": "file",
@@ -380,7 +380,11 @@
       ],
       "loop": [
         "loop"
-      ]
+      ],
+      "site": {
+        "url": "https://www.wresidencesmarinaview.com.sg/",
+        "label": "wresidencesmarinaview.com.sg"
+      }
     },
     {
       "id": "pringles",

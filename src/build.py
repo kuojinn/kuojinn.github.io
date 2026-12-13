@@ -157,6 +157,17 @@ index = f'''
 </main>'''
 
 
+def site_block(pid, s):
+    """The live website: desktop and phone scroll-throughs side by side, and a link out."""
+    if not s:
+        return ''
+    def clip(name, cls):
+        ps, w, h = size(f"assets/{pid}/{name}.jpg")
+        return (f'<figure class="{cls}" style="flex-grow:{w / h:.4f}"><div class="film post" style="aspect-ratio:{w}/{h}">'
+                f'<video src="assets/{pid}/{name}.mp4" poster="{ps}" muted loop playsinline preload="metadata" aria-hidden="true"></video></div></figure>')
+    return (f'<section class="site"><div class="site-row">{clip("site", "site-d")}{clip("site-m", "site-m")}</div>'
+            f'<a class="site-link" href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["label"])} <span aria-hidden="true">↗</span></a></section>')
+
 # ---------- projects ----------
 projects = []
 for i, p in enumerate(P):
@@ -215,6 +226,7 @@ for i, p in enumerate(P):
     {films_block(pid, p['films'], p['title'], p.get('filmShape', ''))}
     {sheet(pid, 'main')}
     {reel(rest)}
+    {site_block(pid, p.get('site'))}
     <p class="body">{e(p['body'])}</p>
     {parts}
     {credits_block(p)}

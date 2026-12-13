@@ -221,3 +221,16 @@ body.home-light .intro { color: rgba(22,21,19,.62); }
   .stage figure, .p-frames > *, .cs-f img { transition: none; }
   .film img, .next img { transition: none; }
 }
+
+/* Live website: desktop and phone recordings share one height */
+.site { display: grid; gap: 16px; margin-top: 12px; }
+.site-row { display: flex; gap: 12px; align-items: flex-start; }
+.site-row > figure { margin: 0; flex-basis: 0; min-width: 0; }
+.site .film video { background: transparent; object-fit: cover; }
+.site-link { font-size: 14px; color: var(--mute); text-decoration: none; justify-self: start; border-bottom: 1px solid currentColor; padding-bottom: 2px; transition: color .3s; }
+.site-link:hover { color: var(--fg); }
+@media (max-width: 699px) {
+  .site-row { flex-direction: column; align-items: center; }
+  .site-row > figure.site-d { width: 100%; flex: none; }
+  .site-row > figure.site-m { width: 62%; flex: none; }
+}
