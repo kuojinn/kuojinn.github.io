@@ -229,12 +229,12 @@ for i, p in enumerate(P):
     </div></div>
   </header>
   <div class="wrap"><div class="inner">
-    <p class="lead">{e(p['line'])}</p>
+    {f'<div class="p-intro"><p class="lead">{e(p["line"])}</p>{case_block(p["case"])}</div>' if p.get('case') else f'<p class="lead">{e(p["line"])}</p>'}
     {films_block(pid, p['films'], p['title'], p.get('filmShape', ''))}
     {sheet(pid, 'main')}
     {reel(rest)}
     {site_block(pid, p.get('site'))}
-    {case_block(p['case']) if p.get('case') else f'<p class="body">{e(p["body"])}</p>'}
+    {'' if p.get('case') else f'<p class="body">{e(p["body"])}</p>'}
     {parts}
     {credits_block(p)}
   </div></div>

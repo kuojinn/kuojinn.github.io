@@ -236,8 +236,16 @@ body.home-light .intro { color: rgba(22,21,19,.62); }
 }
 
 /* Case study: brief, idea, execution, role, result */
-.case { margin: 0; padding-block: calc(var(--space) * .6) 0; display: grid; gap: 22px; max-width: 46ch; }
+.case { margin: 0; padding-block: 0 calc(var(--space) * .6); display: grid; gap: 22px; max-width: 46ch; }
 .case dt { font-size: 13px; letter-spacing: .02em; color: var(--fg); margin-bottom: 6px; }
 .case dd { margin: 0; font-size: 17px; line-height: 1.6; color: var(--mute); }
 .chapter .case { padding-block: 0 28px; }
 @media (min-width: 900px) { .case { margin-left: 50%; } }
+
+/* Line and case copy side by side on wide screens */
+.p-intro .case { padding-bottom: calc(var(--space) * .6); }
+@media (min-width: 900px) {
+  .p-intro { display: grid; grid-template-columns: 1fr 1fr; align-items: start; }
+  .p-intro .lead { padding-right: 40px; }
+  .p-intro .case { margin-left: 0; padding-block: calc(var(--space) + 8px) calc(var(--space) * .6); }
+}
