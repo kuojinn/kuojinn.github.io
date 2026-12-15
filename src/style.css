@@ -234,3 +234,10 @@ body.home-light .intro { color: rgba(22,21,19,.62); }
   .site-row > figure.site-d { width: 100%; flex: none; }
   .site-row > figure.site-m { width: 62%; flex: none; }
 }
+
+/* Case study: brief, idea, execution, role, result */
+.case { margin: 0; padding-block: calc(var(--space) * .6) 0; display: grid; gap: 22px; max-width: 46ch; }
+.case dt { font-size: 13px; letter-spacing: .02em; color: var(--fg); margin-bottom: 6px; }
+.case dd { margin: 0; font-size: 17px; line-height: 1.6; color: var(--mute); }
+.chapter .case { padding-block: 0 28px; }
+@media (min-width: 900px) { .case { margin-left: 50%; } }

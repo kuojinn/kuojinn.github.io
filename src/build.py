@@ -123,6 +123,12 @@ def reel(imgs):
     flush()
     return f'<div class="reel">{"".join(rows)}</div>' if rows else ''
 
+def case_block(c):
+    """Brief, idea, execution, role, result: short labelled paragraphs."""
+    if not c:
+        return ''
+    return '<dl class="case">' + ''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k, v in c) + '</dl>'
+
 def credits_block(p):
     cr = p.get('credits') or []
     if not cr:
@@ -202,6 +208,7 @@ for i, p in enumerate(P):
     <section class="chapter">
       <header class="ch-head"><h3>{e(part['title'])}</h3><span class="yr">{e(part['year'])}</span></header>
       <p class="ch-text">{e(part['text'])}</p>
+      {case_block(part.get('case'))}
       {films_block(pid, part['films'], part['title'])}
       {''.join(sheet(pid, f['key']) for f in part['films'] if f.get('key'))}
       {reel(pimgs)}
@@ -227,7 +234,7 @@ for i, p in enumerate(P):
     {sheet(pid, 'main')}
     {reel(rest)}
     {site_block(pid, p.get('site'))}
-    <p class="body">{e(p['body'])}</p>
+    {case_block(p['case']) if p.get('case') else f'<p class="body">{e(p["body"])}</p>'}
     {parts}
     {credits_block(p)}
   </div></div>

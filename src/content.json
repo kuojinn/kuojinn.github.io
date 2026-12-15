@@ -4,7 +4,7 @@
     "role": "Creative Lead",
     "city": "Singapore",
     "intro": "Kuo Jinn is a creative lead in Singapore, making film, social and brand work.",
-    "summary": "Creative lead in Singapore. Ten years of film, social and brand work at Dentsu, Tribal Worldwide, Distilleri and Briq.",
+    "summary": "Creative lead in Singapore. Ten years of film, social and brand work at Dentsu, Tribal DDB, Distilleri and Briq.",
     "email": "kuojinn@gmail.com",
     "linkedin": "https://www.linkedin.com/in/kuojinntan/"
   },
@@ -14,7 +14,7 @@
       "client": "Nongfu Spring",
       "title": "Unbottle Wonder",
       "sub": "Nongfu Spring Cha π. Creative lead at Briq, 2026.",
-      "line": "Every possibility starts with the twist of a cap.",
+      "line": "Every bottle opens a small wonder.",
       "body": "Cha π, a ready-to-drink tea from China, was launching across Southeast Asia, and the brand's down-to-earth voice had to survive every market. So the wonder begins in an ordinary moment. Twist the cap, and characters from the Cha π world step out beside real people on real streets and rooftops.",
       "films": [
         {
@@ -37,14 +37,36 @@
       "loop": [
         "loop"
       ],
-      "featured": true
+      "featured": true,
+      "case": [
+        [
+          "Brief",
+          "Nongfu Spring's Cha π fruit tea had a China platform built on “infinite possibilities.” The job was to carry that energy into APAC in a way that felt native to the region."
+        ],
+        [
+          "Idea",
+          "Unbottle Wonder turns the simple act of opening a Cha π into the trigger for a magical moment. Unbottle it, and a dream or an interest comes to life."
+        ],
+        [
+          "Execution",
+          "The platform ran through the brand's imagery and two 90-second films that blend 3D CGI characters with real actors, showing how what you love and Cha π line up. I directed a third-party production house through look development, sign-off and post-production. The films aired across Southeast Asia."
+        ],
+        [
+          "My role",
+          "Wrote the APAC strategy and brand platform. Creative direction of the films and the roll-out. Led the pitch that won the account."
+        ],
+        [
+          "Result",
+          "Two 90-second films, aired across Southeast Asia."
+        ]
+      ]
     },
     {
       "id": "shell",
       "client": "Shell Advance",
       "title": "Crazy Good Oil",
       "sub": "Shell Advance, Asia Pacific. Creative lead at Briq, 2025.",
-      "line": "Riders can tell who knows the sport. So riders and mechanics do the talking.",
+      "line": "A racing story, told to everyday riders.",
       "body": "Shell Advance social across Asia Pacific, built from inside riding culture: content made by riders themselves, collaborations with mechanics around the region, a Ducati series, and race weekends with Marc Márquez and Francesco Bagnaia.",
       "filmShape": "tall",
       "films": [
@@ -81,13 +103,31 @@
         "loop1",
         "loop2"
       ],
-      "featured": true
+      "featured": true,
+      "case": [
+        [
+          "Brief",
+          "Shell Advance needed regional APAC social content for its motorcycle engine oils, built around the tagline Crazy Good Oil, that would speak to riders across markets."
+        ],
+        [
+          "Idea",
+          "Two content pillars. The first used Shell's Ducati and MotoGP partnership to give the brand a real racing story. The second explained what the oil does for the rider, through product posts and user-generated content."
+        ],
+        [
+          "Execution",
+          "Ducati collaboration posts and MotoGP calendar content in the first pillar. Product benefit posts and UGC in the second. Soundbite content created with MotoGP rider Marc Márquez ran across both."
+        ],
+        [
+          "My role",
+          "Planned the content strategy and the roll-out across markets, managed stakeholder expectations, and led the creative on the Márquez soundbites. Part of the team that won the account."
+        ]
+      ]
     },
     {
       "id": "pub",
       "client": "PUB",
       "title": "PUB",
-      "sub": "Singapore's National Water Agency. Art director at Tribal Worldwide, 2020 to 2022.",
+      "sub": "Singapore's National Water Agency. Art director at Tribal DDB, 2020 to 2022.",
       "line": "Water arrives so easily it becomes invisible. The work made people see the care inside every drop.",
       "body": "Campaigns for Singapore's national water agency about why water is precious, how it brings people together, and how much love goes into every drop. The team re-pitched PUB and kept the account.",
       "films": [],
@@ -98,7 +138,7 @@
         {
           "title": "The Frog Prince",
           "year": "2020",
-          "text": "A ten minute Qing Ming film set in 1970s Singapore, about filial piety and remembering where our blessings come from. One of PUB's most shared posts of 2020.",
+          "text": "A short film about family, with water running through it.",
           "films": [
             {
               "type": "file",
@@ -124,11 +164,33 @@
             "frog-prince/01"
           ],
           "awards": [
-            "Best Cinematography, Canberra Film Festival",
+            "Only winner from Singapore, Canberra Short Film Festival",
             "Gold, Film (Online), Gong Awards",
-            "Bronze, Direction, Gong Awards",
-            "Gold, Most Effective Use, MARKies",
+            "Bronze, Film and Branded Content: Direction, Gong Awards",
+            "Gold, MARKies",
             "Bronze, Video Stars, AdStars"
+          ],
+          "case": [
+            [
+              "Brief",
+              "PUB wanted to get people thinking about the value of water in a way that felt personal, not like a public service announcement."
+            ],
+            [
+              "Idea",
+              "A ten-minute short film for Qing Ming about a boy growing up in the 1980s, built on the saying that every river has its source. Its message: values passed down by parents are as precious as water."
+            ],
+            [
+              "Execution",
+              "The film launched on Facebook, Instagram and YouTube. A reaction film of fathers and sons watching it, and a theme song for parents, extended it on social."
+            ],
+            [
+              "My role",
+              "Created the social media campaign creative for the film, and art directed further video content for PUB's social channels."
+            ],
+            [
+              "Results",
+              "165k views on PUB's YouTube channel, plus 80k on the reaction film."
+            ]
           ]
         },
         {
@@ -421,7 +483,7 @@
   ],
   "about": [
     "Ten years in Singapore agencies, between strategy, art direction and craft. I'd rather be in the room when the work is made than sign it off from a distance.",
-    "At Briq I grew the creative department from four people to nine, mentored five creatives (three since promoted), and lead creative direction across eight to ten accounts, with pitch wins for Shell and Nongfu Spring Cha π. Before that, Distilleri, Tribal Worldwide and Dentsu, where I went from junior to art director in a year."
+    "At Briq I grew the creative department from four people to nine, mentored five creatives (three since promoted), and lead creative direction across eight to ten accounts, with pitch wins for Shell and Nongfu Spring Cha π. Before that, Distilleri, Tribal DDB and Dentsu, where I went from junior to art director in a year."
   ],
   "experience": [
     [
@@ -434,7 +496,7 @@
     ],
     [
       "2020 to 2022",
-      "Art director, Tribal Worldwide"
+      "Art director, Tribal DDB"
     ],
     [
       "2016 to 2019",
@@ -446,9 +508,9 @@
     "Diploma in Visual Communication, Nanyang Polytechnic, 2011"
   ],
   "awards": [
-    "Gold, Gong Awards and Markees",
+    "Gold, Gong Awards and MARKies",
     "Bronze, Gong Awards and AdStars",
-    "Best Cinematography, Canberra International Film Festival"
+    "Only winner from Singapore, Canberra Short Film Festival"
   ],
   "skills": [
     "Creative and art direction",
